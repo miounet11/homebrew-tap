@@ -1,6 +1,6 @@
 cask "zipp" do
-  version "1.1.17"
-  sha256 "d08d6869e4fc6d61df9ebb416a26b408c064d4cd17d3ffb106ac5281f9c391db"
+  version "1.1.18"
+  sha256 "dc28c75f95fd36e39edcec4f12e1c6c41ae3e271fcf21242594c958bf8d561c1"
 
   url "https://downapp.zippdesk.com/releases/Zipp_#{version}_aarch64.dmg"
   name "Zipp"

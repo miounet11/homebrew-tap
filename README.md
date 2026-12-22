@@ -27,7 +27,7 @@ brew install --cask miounet11/tap/ggremote
 | Cask | App | Version | Architecture | Official Website |
 | :--- | :--- | :---: | :---: | :--- |
 | `zipp` | Zipp (`Zipp.app`) | `1.1.18` | Apple Silicon (`arm64`) | [www.zippdesk.com](https://www.zippdesk.com/) |
-| `ggremote` | GG远程 (`GG远程.app`) | `0.5.6` | Apple Silicon (`arm64`) | [www.ggremote.com](https://www.ggremote.com/) |
+| `ggremote` | GG远程 (`GG远程.app`) | `0.5.7` | Apple Silicon (`arm64`) | [www.ggremote.com](https://www.ggremote.com/) |
 
 ## Upgrade & Uninstall
 

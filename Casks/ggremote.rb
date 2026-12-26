@@ -1,6 +1,6 @@
 cask "ggremote" do
-  version "0.5.19"
-  sha256 "21b896b14a7d65da08fc4640aabdb5fcc3c186795703493f2d59e5528b7ffc4f"
+  version "0.5.20"
+  sha256 "e9353fbe7b03c00601214ce59e893090772aeaf569904a48e93dc231ecfa622b"
 
   url "https://s3.inping.com/ggremote/desktop/GGRemote_#{version}_aarch64.dmg",
       verified: "s3.inping.com/ggremote/"
